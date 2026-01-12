@@ -1,0 +1,14 @@
+C:\Users\aryan\Desktop\WeeklyAssignments\Week3Assignment\PayRollSystem\obj\Debug\net10.0\PayRollSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aryan\Desktop\WeeklyAssignments\Week3Assignment\PayRollSystem\obj\Debug\net10.0\PayRollSystem.AssemblyInfoInputs.cache
+C:\Users\aryan\Desktop\WeeklyAssignments\Week3Assignment\PayRollSystem\obj\Debug\net10.0\PayRollSystem.AssemblyInfo.cs
+C:\Users\aryan\Desktop\WeeklyAssignments\Week3Assignment\PayRollSystem\obj\Debug\net10.0\PayRollSystem.csproj.CoreCompileInputs.cache
+C:\Users\aryan\Desktop\WeeklyAssignments\Week3Assignment\PayRollSystem\bin\Debug\net10.0\PayRollSystem.exe
+C:\Users\aryan\Desktop\WeeklyAssignments\Week3Assignment\PayRollSystem\bin\Debug\net10.0\PayRollSystem.deps.json
+C:\Users\aryan\Desktop\WeeklyAssignments\Week3Assignment\PayRollSystem\bin\Debug\net10.0\PayRollSystem.runtimeconfig.json
+C:\Users\aryan\Desktop\WeeklyAssignments\Week3Assignment\PayRollSystem\bin\Debug\net10.0\PayRollSystem.dll
+C:\Users\aryan\Desktop\WeeklyAssignments\Week3Assignment\PayRollSystem\bin\Debug\net10.0\PayRollSystem.pdb
+C:\Users\aryan\Desktop\WeeklyAssignments\Week3Assignment\PayRollSystem\obj\Debug\net10.0\PayRollSystem.dll
+C:\Users\aryan\Desktop\WeeklyAssignments\Week3Assignment\PayRollSystem\obj\Debug\net10.0\refint\PayRollSystem.dll
+C:\Users\aryan\Desktop\WeeklyAssignments\Week3Assignment\PayRollSystem\obj\Debug\net10.0\PayRollSystem.pdb
+C:\Users\aryan\Desktop\WeeklyAssignments\Week3Assignment\PayRollSystem\obj\Debug\net10.0\PayRollSystem.genruntimeconfig.cache
+C:\Users\aryan\Desktop\WeeklyAssignments\Week3Assignment\PayRollSystem\obj\Debug\net10.0\ref\PayRollSystem.dll
